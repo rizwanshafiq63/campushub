@@ -1,1 +1,1 @@
-const config = { devIndicators: false }; export default config;
+const config = { devIndicators: false, poweredByHeader: false }; export default config;
