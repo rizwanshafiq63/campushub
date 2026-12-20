@@ -1,0 +1,22 @@
+@import "tailwindcss";
+body{@apply min-h-screen flex flex-col; background:#f6f6ef;color:#123c35;font:17px/1.5 Arial,sans-serif}
+header,footer{@apply flex flex-wrap justify-between items-center gap-4; padding:22px 6vw;border-bottom:1px solid #ccd6ce}
+.brand{font:bold 26px Georgia;letter-spacing:-1px}
+nav{@apply flex gap-5 font-semibold}
+nav a:hover{text-decoration:underline}
+main{width:min(88%,1160px);margin:36px auto;flex:1}
+footer{border-top:1px solid #ccd6ce;font-size:14px}
+section{background:repeating-radial-gradient(circle at 98% 110%,transparent 0 19px,#9dd0a844 20px 21px),#104d43;color:white;padding:4vw;border-radius:24px}
+small{font:bold 13px monospace;letter-spacing:1px;text-transform:uppercase}
+section small{color:#d3fd89}
+h1{font:normal clamp(42px,6vw,84px)/1 Georgia;letter-spacing:-.04em;margin:20px 0}
+h2{font:32px Georgia;margin:30px 0 16px}
+h3{font:bold 22px Georgia;margin:12px 0}
+.button,button{@apply inline-block rounded-full px-6 py-3 font-bold cursor-pointer;background:#cff58b;color:#123c35;margin-top:12px}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:16px}
+.grid a,input,select{@apply bg-white rounded-2xl p-5 border border-emerald-900/20}
+.grid a:hover,.button:hover,button:hover{background:#e3f8bc}
+input,select{max-width:100%;margin:6px 10px 6px 0}
+p{max-width:60ch;margin:16px 0}
+@media(max-width:600px){section{padding:26px 18px}nav{font-size:15px}}
+@media(min-width:900px){main{margin:20px auto}section{padding:30px 44px}h1{font-size:64px;margin:14px 0}h2{margin:18px 0 12px}footer{padding-block:14px}}

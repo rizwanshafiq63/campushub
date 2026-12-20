@@ -1,0 +1,8 @@
+[
+ {"code":"CSC337","title":"Advanced Web Technologies","area":"Software","credits":3,"summary":"Build server-rendered applications and investigate caching, deployment and browser security."},
+ {"code":"CSC211","title":"Data Structures","area":"Software","credits":4,"summary":"Compare trees, graphs and hash tables by measuring their performance on real datasets."},
+ {"code":"CSC345","title":"Computer Networks","area":"Systems","credits":4,"summary":"Trace packets across networks and learn how routing and reliable delivery work."},
+ {"code":"CSC301","title":"Operating Systems","area":"Systems","credits":4,"summary":"Explore scheduling, memory management and concurrency through small simulations."},
+ {"code":"CSC410","title":"Machine Learning","area":"Data","credits":3,"summary":"Train classifiers and evaluate their predictions on unseen examples."},
+ {"code":"CSC225","title":"Database Systems","area":"Data","credits":4,"summary":"Design relational schemas and write queries for a campus information system."}
+]
